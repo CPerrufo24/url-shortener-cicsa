@@ -1,0 +1,29 @@
+# Node modules
+**/node_modules/
+
+# Build output
+**/.next/
+**/.vercel/
+**/dist/
+**/.turbo/
+
+# Environment variables
+**/.env
+**/.env.local
+**/.env.*.local
+
+# SQLite database
+**/*.db
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Configuración local
+.eslintrc.json
+.prettierrc
